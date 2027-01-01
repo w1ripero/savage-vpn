@@ -1,0 +1,14 @@
+name: update
+on:
+  schedule: [{cron: '0 * * * *'}]
+  workflow_dispatch:
+permissions: {contents: write}
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 update.py
+      - run: |
+          git config user.name savage-bot; git config user.email bot@savage.local
+          git add sub.txt; git diff --cached --quiet || git commit -m update && git push
