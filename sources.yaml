@@ -102,3 +102,10 @@ sources:
     max_configs: 600
     enabled: true
     notes: Very large aggregator; capped hard
+  - name: sylphnet
+    url: https://raw.githubusercontent.com/ProblemTheCode/SylphNet-public/refs/heads/main/sub/sub_plain.txt
+    priority: 5
+    weight: 4
+    max_configs: 400
+    enabled: true
+    notes: Persian channel, updated every 15 minutes
