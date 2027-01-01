@@ -1,9 +1,0 @@
-#profile-title: SAVAGE VPN | TR
-#profile-update-interval: 3
-#profile-web-page-url: https://github.com/w1ripero/savage-vpn
-#support-url: https://github.com/w1ripero/savage-vpn/issues
-#profile-description: Tested from the collector location (see status.json), NOT verified from inside Iran. Free public proxies: unknown operators, do not use for banking or sensitive accounts.
-vless://45e66283-51ea-4184-8104-bef27b73b989@38.17.64.196:443?security=reality&flow=xtls-rprx-vision&sni=6eceedt.tr2.safetunn.shop&type=tcp&fp=firefox&pbk=oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY&sid=35743ad235e9b7aa#%F0%9F%87%B9%F0%9F%87%B7%20SAVAGE-001%20%7C%20TR%20%7C%20VLESS%20%7C%2074%20%7C%20882ms
-vless://45e66283-51ea-4184-8104-bef27b73b989@164.5.225.111:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=6eceedt.tr2.safetunn.shop&fp=firefox&pbk=oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY&sid=35743ad235e9b7aa&type=tcp&headerType=none&host=6eceedt.tr2.safetunn.shop#%F0%9F%87%B9%F0%9F%87%B7%20SAVAGE-002%20%7C%20TR%20%7C%20VLESS%20%7C%2074%20%7C%20955ms
-vless://45e66283-51ea-4184-8104-bef27b73b989@38.17.65.114:443?security=reality&flow=xtls-rprx-vision&pbk=oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY&fp=firefox&type=raw&sni=6eceedt.tr2.safetunn.shop&sid=35743ad235e9b7aa#%F0%9F%87%B9%F0%9F%87%B7%20SAVAGE-003%20%7C%20TR%20%7C%20VLESS%20%7C%2073%20%7C%20861ms
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@168.222.66.16:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=cloudflare.com&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%B9%F0%9F%87%B7%20SAVAGE-004%20%7C%20TR%20%7C%20VLESS%20%7C%2072%20%7C%20726ms

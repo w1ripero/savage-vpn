@@ -3,5 +3,4 @@
 #profile-web-page-url: https://github.com/w1ripero/savage-vpn
 #support-url: https://github.com/w1ripero/savage-vpn/issues
 #profile-description: Tested from the collector location (see status.json), NOT verified from inside Iran. Free public proxies: unknown operators, do not use for banking or sensitive accounts.
-vless://e9c74198-8649-48c3-af41-6b9463d2f8c9@85.90.196.146:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=x2ZB8fQ2tcPnrJGKwEeoLDsaiMdqXoVkvetGuSyjngI&security=reality&sid=01312a10bde874ca&sni=www.ubuntu.com&type=tcp#%F0%9F%87%B7%F0%9F%87%B4%20SAVAGE-001%20%7C%20RO%20%7C%20VLESS%20%7C%2071%20%7C%20795ms
-vless://fd2d497a-8aa5-4786-a0ef-5ac778d249f3@81.180.93.162:858?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=mobile.telekom.ro&fp=chrome&pbk=pkXw-bIo_cCG58wzJX_U2IDxnLnrevJk3Zdo4ft2eTE&sid=b25fad35f7a026d8#%F0%9F%87%B7%F0%9F%87%B4%20SAVAGE-002%20%7C%20RO%20%7C%20VLESS%20%7C%2046%20%7C%202238ms
+vless://fd2d497a-8aa5-4786-a0ef-5ac778d249f3@81.180.93.162:858?flow=xtls-rprx-vision&fp=chrome&pbk=pkXw-bIo_cCG58wzJX_U2IDxnLnrevJk3Zdo4ft2eTE&security=reality&sid=b25fad35f7a026d8&sni=mobile.telekom.ro#%F0%9F%87%B7%F0%9F%87%B4%20SAVAGE-001%20%7C%20RO%20%7C%20VLESS%20%7C%2074%20%7C%20962ms

@@ -3,4 +3,5 @@
 #profile-web-page-url: https://github.com/w1ripero/savage-vpn
 #support-url: https://github.com/w1ripero/savage-vpn/issues
 #profile-description: Tested from the collector location (see status.json), NOT verified from inside Iran. Free public proxies: unknown operators, do not use for banking or sensitive accounts.
-vless://6fd67056-b936-4e7c-bf43-fc4b69c965d8@ercefigyhlynzpzaax.ffssslsonline.buzz:443?security=reality&pbk=zgkTzXOw0NXuaQVKrsWDyMf63cnJ8vuXSctDRDWIYxg&sid=586d97f1697041&fp=ios&sni=fastcdn.hoyoverse.com&flow=xtls-rprx-vision#%F0%9F%87%B9%F0%9F%87%BC%20SAVAGE-001%20%7C%20TW%20%7C%20VLESS%20%7C%2074%20%7C%20669ms
+vless://3963f2bd-4aea-4461-b8e5-d485c76de9ce@154.9.247.40:443?security=reality&pbk=5m097eI1NG5Dp1moupuIcsLaBKUJt9EQfk_nW0Qn51I&sid=67e88077ab331caa&fp=chrome&sni=www.cloudflare.com&flow=xtls-rprx-vision#%F0%9F%87%B9%F0%9F%87%BC%20SAVAGE-001%20%7C%20TW%20%7C%20VLESS%20%7C%2077%20%7C%20622ms
+vless://6fd67056-b936-4e7c-bf43-fc4b69c965d8@ercefigyhlynzpzaax.ffssslsonline.buzz:443?security=reality&pbk=zgkTzXOw0NXuaQVKrsWDyMf63cnJ8vuXSctDRDWIYxg&sid=586d97f1697041&fp=ios&sni=fastcdn.hoyoverse.com&flow=xtls-rprx-vision#%F0%9F%87%B9%F0%9F%87%BC%20SAVAGE-002%20%7C%20TW%20%7C%20VLESS%20%7C%2077%20%7C%20678ms
