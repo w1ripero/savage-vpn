@@ -1,14 +1,75 @@
-name: update
+name: SAVAGE VPN update
+
 on:
-  schedule: [{cron: '0 * * * *'}]
+  schedule:
+    # every 3 hours (UTC). Real proxy testing takes minutes; hourly would
+    # mostly re-test the same pool and spam commits.
+    - cron: "*/15 * * * *"
   workflow_dispatch:
-permissions: {contents: write}
+    inputs:
+      test_limit:
+        description: "How many candidate configs to really test"
+        required: false
+        default: "700"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: savage-vpn-update
+  cancel-in-progress: false
+
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 55
     steps:
       - uses: actions/checkout@v4
-      - run: python3 update.py
-      - run: |
-          git config user.name savage-bot; git config user.email bot@savage.local
-          git add sub.txt; git diff --cached --quiet || git commit -m update && git push
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Unit tests
+        run: python3 -m unittest discover -s tests -v
+
+      - name: Collect, filter and really test proxies
+        # Downloads sing-box (pinned version + sha256) from the official
+        # SagerNet release, then makes HTTPS requests through each proxy.
+        # NOTE: the runner is NOT in Iran; status.json records the egress
+        # country and iran_verified=false. Do not claim Iran verification.
+        run: >
+          python3 collector.py --install-sing-box
+          --test-limit "${{ inputs.test_limit || '700' }}"
+          --rounds 3 --timeout 8 --concurrency 20
+
+      - name: Summary
+        if: always()
+        run: |
+          python3 - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json, pathlib
+          p = pathlib.Path("status.json")
+          if p.exists():
+              s = json.loads(p.read_text())
+              print("## SAVAGE VPN run")
+              print(f"- generated: {s['generated_at_utc']} ({s['duration_seconds']}s)")
+              print(f"- test egress: {s['test_location']['egress_country']} "
+                    f"(iran_verified={s['iran_verified']})")
+              print(f"- counts: {s['counts']}")
+              print(f"- sub countries: {s['sub_countries']}")
+              print(f"- sub protocols: {s['sub_protocols']}")
+          PY
+
+      - name: Commit outputs
+        run: |
+          git config user.name "savage-bot"
+          git config user.email "bot@savage.local"
+          git add sub.txt best.txt countries protocols status.json \
+                  feedback.csv results.csv
+          if git diff --cached --quiet; then
+            echo "no changes"
+            exit 0
+          fi
+          git commit -m "update: $(date -u +%Y-%m-%dT%H:%MZ) tested subscription"
+          git pull --rebase origin main || true
+          git push
