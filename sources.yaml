@@ -1,0 +1,104 @@
+# SAVAGE VPN sources — public subscription lists only.
+# The collector downloads these as plain text and parses config URIs.
+# It NEVER executes code from a source. No tokens / personal accounts.
+# priority: lower = more trusted / Iran-focused. weight: 0..5 source-trust score.
+# max_configs: per-source cap after parsing (keeps one mega-list from flooding the pool).
+sources:
+  - name: morpheus-verified-iran
+    url: https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/verified-iran.txt
+    priority: 1
+    weight: 5
+    max_configs: 200
+    enabled: true
+    notes: Iran-focused verified bundle
+  - name: radikal-iran
+    url: https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/iran/configs.txt
+    priority: 2
+    weight: 5
+    max_configs: 300
+    enabled: true
+    notes: Iran-focused list
+  - name: morpheus-top
+    url: https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/top.txt
+    priority: 3
+    weight: 4
+    max_configs: 100
+    enabled: true
+    notes: Curated top bundle
+  - name: radikal-top100
+    url: https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/top100.txt
+    priority: 4
+    weight: 4
+    max_configs: 150
+    enabled: true
+    notes: Curated top 100
+  - name: morpheus-iran
+    url: https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/iran.txt
+    priority: 5
+    weight: 4
+    max_configs: 600
+    enabled: true
+    notes: Large Iran bundle
+  - name: cnt-cafe
+    url: https://raw.githubusercontent.com/CNT-Cafe/Public-Configs/main/%E2%9C%A7%20Public%20Configs
+    priority: 6
+    weight: 3
+    max_configs: 300
+    enabled: true
+    notes: Telegram-collected public configs; contains some fake/invalid entries that the filter must drop
+  - name: mahdibland-eternity
+    url: https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/Eternity.txt
+    priority: 7
+    weight: 3
+    max_configs: 250
+    enabled: true
+    notes: Aggregator curated list
+  - name: barryfar-sub1
+    url: https://raw.githubusercontent.com/barry-far/V2ray-config/main/Sub1.txt
+    priority: 8
+    weight: 3
+    max_configs: 400
+    enabled: true
+    notes: Aggregator subscription 1
+  - name: roosterkid-v2ray
+    url: https://raw.githubusercontent.com/roosterkid/openproxylist/main/V2RAY_RAW.txt
+    priority: 9
+    weight: 2
+    max_configs: 200
+    enabled: true
+    notes: Open proxy list V2Ray raw
+  - name: ermaozi
+    url: https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/v2ray.txt
+    priority: 10
+    weight: 2
+    max_configs: 300
+    enabled: true
+    notes: Aggregator
+  - name: peasoft-nomorewalls
+    url: https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.txt
+    priority: 11
+    weight: 2
+    max_configs: 300
+    enabled: true
+    notes: Base64 subscription
+  - name: aliilapro
+    url: https://raw.githubusercontent.com/ALIILAPRO/v2rayNG-Config/main/server.txt
+    priority: 12
+    weight: 2
+    max_configs: 500
+    enabled: true
+    notes: Large aggregator
+  - name: mahdibland-merge
+    url: https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/sub/sub_merge.txt
+    priority: 13
+    weight: 2
+    max_configs: 600
+    enabled: true
+    notes: Large merged aggregator
+  - name: barryfar-all
+    url: https://raw.githubusercontent.com/barry-far/V2ray-config/main/All_Configs_Sub.txt
+    priority: 14
+    weight: 1
+    max_configs: 600
+    enabled: true
+    notes: Very large aggregator; capped hard
