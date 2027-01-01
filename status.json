@@ -1,0 +1,316 @@
+{
+  "generated_at_utc": "2027-01-01T09:49:46.808291+00:00",
+  "generated_at_tehran": "2027-01-01T13:19:46.808291+03:30",
+  "duration_seconds": 291,
+  "tested": true,
+  "test_method": "sing-box local SOCKS inbound per config, HTTPS GET https://www.cloudflare.com/cdn-cgi/trace through the proxy, 3 rounds, timeout 8s, concurrency 20; speed: 1MB from speed.cloudflare.com for top candidates",
+  "sing_box": "sing-box version 1.14.13",
+  "dial_mode": "direct",
+  "test_location": {
+    "egress_country": "US",
+    "cloudflare_colo": "IAD",
+    "tested_from_iran": false,
+    "note": "Tests were run from the collector machine above, not from inside Iran (unless egress_country == IR). Iranian ISP filtering is NOT verified by this run."
+  },
+  "iran_verified": false,
+  "warning_fa": "این تست‌ها از داخل ایران انجام نشده‌اند (مگر اینکه egress_country برابر IR باشد)؛ کارکردن روی اینترنت ایران تأیید نشده و نیازمند بازخورد کاربر است.",
+  "counts": {
+    "sources_enabled": 14,
+    "raw_uris": 18836,
+    "parsed_ok_before_dedupe": 4114,
+    "unique_valid": 2534,
+    "test_pool": 700,
+    "survived_at_least_1_round": 334,
+    "survived_at_least_2_rounds": 332,
+    "survived_all_rounds": 314,
+    "sub_txt": 300,
+    "best_txt": 50
+  },
+  "sub_countries": {
+    "US": 74,
+    "NL": 49,
+    "DE": 46,
+    "PL": 18,
+    "FI": 11,
+    "JP": 11,
+    "FR": 10,
+    "CH": 9,
+    "CA": 8,
+    "GB": 8,
+    "SE": 7,
+    "SG": 7,
+    "HK": 6,
+    "AT": 4,
+    "IT": 4,
+    "ES": 3,
+    "KR": 3,
+    "RO": 3,
+    "BG": 3,
+    "TR": 3,
+    "IE": 2,
+    "BE": 1,
+    "BR": 1,
+    "CZ": 1,
+    "IL": 1,
+    "MY": 1,
+    "ZA": 1,
+    "RU": 1,
+    "AE": 1,
+    "IN": 1,
+    "NG": 1,
+    "TW": 1
+  },
+  "best_countries": {
+    "US": 12,
+    "DE": 12,
+    "CA": 7,
+    "NL": 5,
+    "CH": 3,
+    "AT": 3,
+    "PL": 3,
+    "FR": 1,
+    "GB": 1,
+    "IE": 1,
+    "SE": 1,
+    "FI": 1
+  },
+  "sub_protocols": {
+    "vless": 205,
+    "hysteria2": 13,
+    "ss": 79,
+    "vmess": 1,
+    "tuic": 2
+  },
+  "reject_reasons": {
+    "insecure_tls_flag": 204,
+    "unsupported_transport_xhttp": 101,
+    "weak_password": 63,
+    "ss_bad_userinfo": 34,
+    "bad_port": 31,
+    "ss_weak_or_unknown_method": 30,
+    "bad_encryption": 24,
+    "private_or_reserved_ip": 20,
+    "bad_uuid": 6,
+    "reality_missing_public_key": 3,
+    "weak_or_unknown_cipher": 2,
+    "bad_flow": 2
+  },
+  "sources": {
+    "morpheus-verified-iran": {
+      "url": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/verified-iran.txt",
+      "fetched": true,
+      "raw_uris": 61,
+      "accepted": 46,
+      "error": ""
+    },
+    "radikal-iran": {
+      "url": "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/iran/configs.txt",
+      "fetched": true,
+      "raw_uris": 243,
+      "accepted": 205,
+      "error": ""
+    },
+    "morpheus-top": {
+      "url": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/top.txt",
+      "fetched": true,
+      "raw_uris": 30,
+      "accepted": 27,
+      "error": ""
+    },
+    "radikal-top100": {
+      "url": "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/top100.txt",
+      "fetched": true,
+      "raw_uris": 100,
+      "accepted": 83,
+      "error": ""
+    },
+    "morpheus-iran": {
+      "url": "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/iran.txt",
+      "fetched": true,
+      "raw_uris": 2207,
+      "accepted": 600,
+      "error": ""
+    },
+    "cnt-cafe": {
+      "url": "https://raw.githubusercontent.com/CNT-Cafe/Public-Configs/main/%E2%9C%A7%20Public%20Configs",
+      "fetched": true,
+      "raw_uris": 198,
+      "accepted": 192,
+      "error": ""
+    },
+    "mahdibland-eternity": {
+      "url": "https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/Eternity.txt",
+      "fetched": true,
+      "raw_uris": 200,
+      "accepted": 199,
+      "error": ""
+    },
+    "barryfar-sub1": {
+      "url": "https://raw.githubusercontent.com/barry-far/V2ray-config/main/Sub1.txt",
+      "fetched": true,
+      "raw_uris": 488,
+      "accepted": 400,
+      "error": ""
+    },
+    "roosterkid-v2ray": {
+      "url": "https://raw.githubusercontent.com/roosterkid/openproxylist/main/V2RAY_RAW.txt",
+      "fetched": true,
+      "raw_uris": 150,
+      "accepted": 131,
+      "error": ""
+    },
+    "ermaozi": {
+      "url": "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/v2ray.txt",
+      "fetched": true,
+      "raw_uris": 387,
+      "accepted": 269,
+      "error": ""
+    },
+    "peasoft-nomorewalls": {
+      "url": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.txt",
+      "fetched": true,
+      "raw_uris": 356,
+      "accepted": 262,
+      "error": ""
+    },
+    "aliilapro": {
+      "url": "https://raw.githubusercontent.com/ALIILAPRO/v2rayNG-Config/main/server.txt",
+      "fetched": true,
+      "raw_uris": 2876,
+      "accepted": 500,
+      "error": ""
+    },
+    "mahdibland-merge": {
+      "url": "https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/sub/sub_merge.txt",
+      "fetched": true,
+      "raw_uris": 4232,
+      "accepted": 600,
+      "error": ""
+    },
+    "barryfar-all": {
+      "url": "https://raw.githubusercontent.com/barry-far/V2ray-config/main/All_Configs_Sub.txt",
+      "fetched": true,
+      "raw_uris": 7308,
+      "accepted": 600,
+      "error": ""
+    }
+  },
+  "scoring_formula": {
+    "total": 100,
+    "success_rate": "40 * rounds_ok / rounds_tried",
+    "latency": "25 * clamp01(1 - (median_ms - 100) / 2400)  # 100ms->25, 2500ms->0",
+    "speed": "15 * clamp01(mbps / 20)  # only for speed-tested top candidates, else 0",
+    "security": "10 reality / 9 hysteria2+tuic / 8 vless+trojan TLS / 7 vmess TLS or shadowsocks / 1 plaintext",
+    "stability": "5 * clamp01(1 - stdev_ms / median_ms)",
+    "source_trust": "5 * clamp01((source_weight + min(extra_sources,2)) / 7)"
+  },
+  "limits": {
+    "sub_max": 300,
+    "best_max": 50,
+    "country_cap_sub": 45,
+    "country_cap_best": 12
+  },
+  "fill_note": "",
+  "best_top10": [
+    {
+      "rank": 1,
+      "config_id": "80cb8bd6c07f",
+      "country": "US",
+      "protocol": "vless",
+      "score": 99.2,
+      "median_ms": 30,
+      "speed_mbps": 132.32,
+      "rounds": "3/3"
+    },
+    {
+      "rank": 2,
+      "config_id": "610b235176ef",
+      "country": "US",
+      "protocol": "vless",
+      "score": 99.1,
+      "median_ms": 22,
+      "speed_mbps": 119.69,
+      "rounds": "3/3"
+    },
+    {
+      "rank": 3,
+      "config_id": "f6afda655199",
+      "country": "US",
+      "protocol": "vless",
+      "score": 98.8,
+      "median_ms": 124,
+      "speed_mbps": 32.43,
+      "rounds": "3/3"
+    },
+    {
+      "rank": 4,
+      "config_id": "b439c52e3619",
+      "country": "CA",
+      "protocol": "vless",
+      "score": 98.6,
+      "median_ms": 160,
+      "speed_mbps": 27.81,
+      "rounds": "3/3"
+    },
+    {
+      "rank": 5,
+      "config_id": "155a11888cf0",
+      "country": "US",
+      "protocol": "vless",
+      "score": 98.5,
+      "median_ms": 51,
+      "speed_mbps": 54.31,
+      "rounds": "3/3"
+    },
+    {
+      "rank": 6,
+      "config_id": "ed3b87f6c869",
+      "country": "US",
+      "protocol": "vless",
+      "score": 98.5,
+      "median_ms": 62,
+      "speed_mbps": 60.78,
+      "rounds": "3/3"
+    },
+    {
+      "rank": 7,
+      "config_id": "9bd9808e1e78",
+      "country": "US",
+      "protocol": "vless",
+      "score": 98.4,
+      "median_ms": 178,
+      "speed_mbps": 22.53,
+      "rounds": "3/3"
+    },
+    {
+      "rank": 8,
+      "config_id": "4bbc6705e093",
+      "country": "US",
+      "protocol": "vless",
+      "score": 98.3,
+      "median_ms": 120,
+      "speed_mbps": 44.01,
+      "rounds": "3/3"
+    },
+    {
+      "rank": 9,
+      "config_id": "5807ed2347e9",
+      "country": "US",
+      "protocol": "vless",
+      "score": 98.2,
+      "median_ms": 106,
+      "speed_mbps": 25.79,
+      "rounds": "3/3"
+    },
+    {
+      "rank": 10,
+      "config_id": "2f10a92d1312",
+      "country": "US",
+      "protocol": "vless",
+      "score": 97.7,
+      "median_ms": 45,
+      "speed_mbps": 52.6,
+      "rounds": "3/3"
+    }
+  ]
+}

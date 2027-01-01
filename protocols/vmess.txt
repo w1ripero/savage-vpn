@@ -1,0 +1,6 @@
+#profile-title: SAVAGE VPN | VMESS
+#profile-update-interval: 3
+#profile-web-page-url: https://github.com/w1ripero/savage-vpn
+#support-url: https://github.com/w1ripero/savage-vpn/issues
+#profile-description: Tested from the collector location (see status.json), NOT verified from inside Iran. Free public proxies: unknown operators, do not use for banking or sensitive accounts.
+vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HuPCfh6wgU0FWQUdFLTAwMSB8IFNHIHwgVk1FU1MgfCA0MCB8IDU0NTZtcyIsICJhZGQiOiAic2cyLnNwcmVhZC1kZXYuY29tIiwgInBvcnQiOiAiODQ0MyIsICJ0eXBlIjogIm5vbmUiLCAiaWQiOiAiYWFhZjUzYWItMjdkYS00OTU3LWIxMzYtY2NmMjQxNGRiMGE0IiwgImFpZCI6ICIwIiwgIm5ldCI6ICJ3cyIsICJwYXRoIjogIi9hNTk2YzFkYmJkNzMwLyIsICJob3N0IjogInNnMi5zcHJlYWQtZGV2LmNvbSIsICJ0bHMiOiAidGxzIiwgInNraXAtY2VydC12ZXJpZnkiOiB0cnVlfQ==

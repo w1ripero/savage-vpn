@@ -1,0 +1,6 @@
+#profile-title: SAVAGE VPN | TW
+#profile-update-interval: 3
+#profile-web-page-url: https://github.com/w1ripero/savage-vpn
+#support-url: https://github.com/w1ripero/savage-vpn/issues
+#profile-description: Tested from the collector location (see status.json), NOT verified from inside Iran. Free public proxies: unknown operators, do not use for banking or sensitive accounts.
+vless://6fd67056-b936-4e7c-bf43-fc4b69c965d8@ercefigyhlynzpzaax.ffssslsonline.buzz:443?security=reality&pbk=zgkTzXOw0NXuaQVKrsWDyMf63cnJ8vuXSctDRDWIYxg&sid=586d97f1697041&fp=ios&sni=fastcdn.hoyoverse.com&flow=xtls-rprx-vision#%F0%9F%87%B9%F0%9F%87%BC%20SAVAGE-001%20%7C%20TW%20%7C%20VLESS%20%7C%2067%20%7C%201421ms

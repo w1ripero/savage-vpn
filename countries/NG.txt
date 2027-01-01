@@ -1,0 +1,6 @@
+#profile-title: SAVAGE VPN | NG
+#profile-update-interval: 3
+#profile-web-page-url: https://github.com/w1ripero/savage-vpn
+#support-url: https://github.com/w1ripero/savage-vpn/issues
+#profile-description: Tested from the collector location (see status.json), NOT verified from inside Iran. Free public proxies: unknown operators, do not use for banking or sensitive accounts.
+hysteria2://b652305a-0c63-4527-8cb3-0ea582076124@103.97.91.17:2443?insecure=0&sni=la.freeguard.org#%F0%9F%87%B3%F0%9F%87%AC%20SAVAGE-001%20%7C%20NG%20%7C%20HYSTERIA2%20%7C%2070%20%7C%201100ms
