@@ -3,4 +3,4 @@
 #profile-web-page-url: https://github.com/w1ripero/savage-vpn
 #support-url: https://github.com/w1ripero/savage-vpn/issues
 #profile-description: Tested from the collector location (see status.json), NOT verified from inside Iran. Free public proxies: unknown operators, do not use for banking or sensitive accounts.
-vless://8ebb90ec-bc3e-4a67-b230-040cb9fd2229@34.255.236.200:443?security=tls&sni=aws23-5f99.ir-learn.com&type=ws&host=aws23-5f99.ir-learn.com&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dzeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu&fp=chrome&alpn=http%2F1.1&allowInsecure=0#%F0%9F%87%AE%F0%9F%87%AA%20SAVAGE-001%20%7C%20IE%20%7C%20VLESS%20%7C%2055%20%7C%203148ms
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpOYnY0NnpldXJ5TVFtTm9T@20.234.5.213:443#%F0%9F%87%AE%F0%9F%87%AA%20SAVAGE-001%20%7C%20IE%20%7C%20SS%20%7C%2079%20%7C%20368ms

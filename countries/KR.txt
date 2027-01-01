@@ -3,5 +3,5 @@
 #profile-web-page-url: https://github.com/w1ripero/savage-vpn
 #support-url: https://github.com/w1ripero/savage-vpn/issues
 #profile-description: Tested from the collector location (see status.json), NOT verified from inside Iran. Free public proxies: unknown operators, do not use for banking or sensitive accounts.
-hy2://C0DD7bgChaltqnh%2FT2az6ijM@193.122.106.29:20000?obfs=salamander&obfs-password=C0DD7bgChaltqnh%2FT2az6ijM&sni=hy2-kr.whuiy.xyz#%F0%9F%87%B0%F0%9F%87%B7%20SAVAGE-001%20%7C%20KR%20%7C%20HYSTERIA2%20%7C%2078%20%7C%20563ms
-vless://e7765aef-85f4-4462-a599-a07bbe3919b5@108.165.140.148:8443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=KQMDDdGj3hem9JcqiXUvnaWMI27W3VHUyXwPhR3B_CM&security=reality&sid=a0&sni=w0n2t.anitama.net&type=tcp#%F0%9F%87%B0%F0%9F%87%B7%20SAVAGE-002%20%7C%20KR%20%7C%20VLESS%20%7C%2074%20%7C%20646ms
+hy2://C0DD7bgChaltqnh%2FT2az6ijM@193.122.106.29:20000?obfs=salamander&obfs-password=C0DD7bgChaltqnh%2FT2az6ijM&sni=hy2-kr.whuiy.xyz#%F0%9F%87%B0%F0%9F%87%B7%20SAVAGE-001%20%7C%20KR%20%7C%20HYSTERIA2%20%7C%2078%20%7C%20552ms
+vless://e7765aef-85f4-4462-a599-a07bbe3919b5@108.165.140.148:8443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=KQMDDdGj3hem9JcqiXUvnaWMI27W3VHUyXwPhR3B_CM&security=reality&sid=a0&sni=w0n2t.anitama.net&type=tcp#%F0%9F%87%B0%F0%9F%87%B7%20SAVAGE-002%20%7C%20KR%20%7C%20VLESS%20%7C%2074%20%7C%20618ms

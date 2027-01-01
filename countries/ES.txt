@@ -3,7 +3,9 @@
 #profile-web-page-url: https://github.com/w1ripero/savage-vpn
 #support-url: https://github.com/w1ripero/savage-vpn/issues
 #profile-description: Tested from the collector location (see status.json), NOT verified from inside Iran. Free public proxies: unknown operators, do not use for banking or sensitive accounts.
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@93.177.115.99:19999#%F0%9F%87%AA%F0%9F%87%B8%20SAVAGE-001%20%7C%20ES%20%7C%20SS%20%7C%2077%20%7C%20433ms
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@93.177.115.18:19999#%F0%9F%87%AA%F0%9F%87%B8%20SAVAGE-002%20%7C%20ES%20%7C%20SS%20%7C%2077%20%7C%20442ms
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpxSXRHOFN1ZVlRY1A=@108.181.121.170:443#%F0%9F%87%AA%F0%9F%87%B8%20SAVAGE-003%20%7C%20ES%20%7C%20SS%20%7C%2068%20%7C%20914ms
-vless://55bd4521-3f45-4749-9855-6f37d0140984@196.242.3.52:443?security=reality&flow=xtls-rprx-vision&sni=da1c91t.es2.hopnode.icu&type=tcp&fp=chrome&pbk=DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ&sid=495b02e4ce9bacd3#%F0%9F%87%AA%F0%9F%87%B8%20SAVAGE-004%20%7C%20ES%20%7C%20VLESS%20%7C%2057%20%7C%206799ms
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@93.177.115.99:19999#%F0%9F%87%AA%F0%9F%87%B8%20SAVAGE-001%20%7C%20ES%20%7C%20SS%20%7C%2077%20%7C%20434ms
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@93.177.115.18:19999#%F0%9F%87%AA%F0%9F%87%B8%20SAVAGE-002%20%7C%20ES%20%7C%20SS%20%7C%2077%20%7C%20441ms
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpxSXRHOFN1ZVlRY1A=@108.181.121.170:443#%F0%9F%87%AA%F0%9F%87%B8%20SAVAGE-003%20%7C%20ES%20%7C%20SS%20%7C%2072%20%7C%20839ms
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@93.177.115.79:52014?security=reality&type=tcp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#%F0%9F%87%AA%F0%9F%87%B8%20SAVAGE-004%20%7C%20ES%20%7C%20VLESS%20%7C%2065%20%7C%20621ms
+vless://55bd4521-3f45-4749-9855-6f37d0140984@196.242.3.52:443?security=reality&flow=xtls-rprx-vision&sni=da1c91t.es2.hopnode.icu&type=tcp&fp=chrome&pbk=DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ&sid=495b02e4ce9bacd3#%F0%9F%87%AA%F0%9F%87%B8%20SAVAGE-005%20%7C%20ES%20%7C%20VLESS%20%7C%2057%20%7C%205283ms
+vless://55bd4521-3f45-4749-9855-6f37d0140984@da1c91t.es2.hopnode.icu:443?security=reality&sni=da1c91t.es2.hopnode.icu&fp=chrome&pbk=DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ&sid=495b02e4ce9bacd3&type=tcp&flow=xtls-rprx-vision&packetEncoding=xudp&encryption=none#%F0%9F%87%AA%F0%9F%87%B8%20SAVAGE-006%20%7C%20ES%20%7C%20VLESS%20%7C%2044%20%7C%205618ms

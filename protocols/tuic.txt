@@ -3,5 +3,5 @@
 #profile-web-page-url: https://github.com/w1ripero/savage-vpn
 #support-url: https://github.com/w1ripero/savage-vpn/issues
 #profile-description: Tested from the collector location (see status.json), NOT verified from inside Iran. Free public proxies: unknown operators, do not use for banking or sensitive accounts.
-tuic://4aa8b639-21ab-45df-acf3-1b9f9a605e35:alvin9999.com@quick2.634570.xyz:33556?alpn=h3&congestion_control=cubic&sni=quick2.634570.xyz&sub_tag=M003-260806&udp=true&udp_relay_mode=native#%F0%9F%87%BA%F0%9F%87%B8%20SAVAGE-001%20%7C%20US%20%7C%20TUIC%20%7C%2086%20%7C%20284ms
-tuic://4aa8b639-21ab-45df-acf3-1b9f9a605e35:alvin9999.com@198.247.70.193:33556?security=tls&sni=quick2.634570.xyz&alpn=h3#%F0%9F%87%BA%F0%9F%87%B8%20SAVAGE-002%20%7C%20US%20%7C%20TUIC%20%7C%2083%20%7C%20248ms
+tuic://4aa8b639-21ab-45df-acf3-1b9f9a605e35:alvin9999.com@quick2.634570.xyz:33556?alpn=h3&congestion_control=cubic&sni=quick2.634570.xyz&sub_tag=M003-260806&udp=true&udp_relay_mode=native#%F0%9F%87%BA%F0%9F%87%B8%20SAVAGE-001%20%7C%20US%20%7C%20TUIC%20%7C%2077%20%7C%20589ms
+tuic://4aa8b639-21ab-45df-acf3-1b9f9a605e35:alvin9999.com@198.247.70.193:33556?security=tls&sni=quick2.634570.xyz&alpn=h3#%F0%9F%87%BA%F0%9F%87%B8%20SAVAGE-002%20%7C%20US%20%7C%20TUIC%20%7C%2077%20%7C%20242ms

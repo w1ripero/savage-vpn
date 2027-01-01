@@ -3,5 +3,6 @@
 #profile-web-page-url: https://github.com/w1ripero/savage-vpn
 #support-url: https://github.com/w1ripero/savage-vpn/issues
 #profile-description: Tested from the collector location (see status.json), NOT verified from inside Iran. Free public proxies: unknown operators, do not use for banking or sensitive accounts.
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.152.192.184:52014?security=reality&type=tcp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#%F0%9F%87%A7%F0%9F%87%AA%20SAVAGE-001%20%7C%20BE%20%7C%20VLESS%20%7C%2078%20%7C%20617ms
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@188.191.111.29:19999#%F0%9F%87%A7%F0%9F%87%AA%20SAVAGE-002%20%7C%20BE%20%7C%20SS%20%7C%2077%20%7C%20432ms
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.152.192.51:52014?security=reality&type=tcp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#%F0%9F%87%A7%F0%9F%87%AA%20SAVAGE-001%20%7C%20BE%20%7C%20VLESS%20%7C%2078%20%7C%20599ms
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@188.191.111.57:52014?security=reality&type=tcp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#%F0%9F%87%A7%F0%9F%87%AA%20SAVAGE-002%20%7C%20BE%20%7C%20VLESS%20%7C%2078%20%7C%20602ms
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@188.191.111.29:19999#%F0%9F%87%A7%F0%9F%87%AA%20SAVAGE-003%20%7C%20BE%20%7C%20SS%20%7C%2077%20%7C%20436ms
