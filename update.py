@@ -1,5 +1,5 @@
 import urllib.request,re
-src=["https://raw.githubusercontent.com/CNT-Cafe/Public-Configs/main/%E2%9C%A7%20Public%20Configs","https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/verified-iran.txt","https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/top100.txt"]
+src=["https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/iran.txt","https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/iran/configs.txt","https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/top.txt","https://raw.githubusercontent.com/CNT-Cafe/Public-Configs/main/%E2%9C%A7%20Public%20Configs","https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/verified-iran.txt","https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/top100.txt"]
 seen=[];s=set()
 for u in src:
  try:d=urllib.request.urlopen(u,timeout=30).read().decode(errors='ignore')
