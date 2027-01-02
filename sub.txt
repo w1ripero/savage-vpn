@@ -1,7 +1,8 @@
 #profile-title: SAVAGE VPN
 #profile-update-interval: 3
-vless://a3f7c91d-4e2b-4a8f-9c3d-1e5b7a9f02d4@savage-vpn.wiripham.workers.dev:443?encryption=none&security=tls&type=ws&host=savage-vpn.wiripham.workers.dev&sni=savage-vpn.wiripham.workers.dev&path=%2F#SAVAGE%20%7C%20Own%20Worker%20%7C%20VLESS%20%7C%201
-vless://a3f7c91d-4e2b-4a8f-9c3d-1e5b7a9f02d4@savage-vpn.wiripham.workers.dev:443?encryption=none&security=tls&type=ws&host=savage-vpn.wiripham.workers.dev&sni=savage-vpn.wiripham.workers.dev&path=%2F%3Fed%3D2048#SAVAGE%20%7C%20Own%20Worker%20EarlyData%20%7C%20VLESS%20%7C%202
-vless://a3f7c91d-4e2b-4a8f-9c3d-1e5b7a9f02d4@104.21.32.1:443?encryption=none&security=tls&type=ws&host=savage-vpn.wiripham.workers.dev&sni=savage-vpn.wiripham.workers.dev&path=%2F#SAVAGE%20%7C%20Own%20Worker%20CleanIP1%20%7C%20VLESS%20%7C%203
-vless://a3f7c91d-4e2b-4a8f-9c3d-1e5b7a9f02d4@172.67.134.27:443?encryption=none&security=tls&type=ws&host=savage-vpn.wiripham.workers.dev&sni=savage-vpn.wiripham.workers.dev&path=%2F#SAVAGE%20%7C%20Own%20Worker%20CleanIP2%20%7C%20VLESS%20%7C%204
-vless://a3f7c91d-4e2b-4a8f-9c3d-1e5b7a9f02d4@104.16.132.229:443?encryption=none&security=tls&type=ws&host=savage-vpn.wiripham.workers.dev&sni=savage-vpn.wiripham.workers.dev&path=%2F#SAVAGE%20%7C%20Own%20Worker%20CleanIP3%20%7C%20VLESS%20%7C%205
+vless://a3f7c91d-4e2b-4a8f-9c3d-1e5b7a9f02d4@savage-vpn.pages.dev:443?encryption=none&security=tls&type=ws&host=savage-vpn.pages.dev&sni=savage-vpn.pages.dev&path=%2F#SAVAGE%20%7C%20Pages%20%7C%20VLESS%20%7C%201
+vless://a3f7c91d-4e2b-4a8f-9c3d-1e5b7a9f02d4@savage-vpn.pages.dev:443?encryption=none&security=tls&type=ws&host=savage-vpn.pages.dev&sni=savage-vpn.pages.dev&path=%2F%3Fed%3D2048#SAVAGE%20%7C%20Pages%20EarlyData%20%7C%20VLESS%20%7C%202
+vless://a3f7c91d-4e2b-4a8f-9c3d-1e5b7a9f02d4@104.21.32.1:443?encryption=none&security=tls&type=ws&host=savage-vpn.pages.dev&sni=savage-vpn.pages.dev&path=%2F#SAVAGE%20%7C%20Pages%20CleanIP1%20%7C%20VLESS%20%7C%203
+vless://a3f7c91d-4e2b-4a8f-9c3d-1e5b7a9f02d4@172.67.134.27:443?encryption=none&security=tls&type=ws&host=savage-vpn.pages.dev&sni=savage-vpn.pages.dev&path=%2F#SAVAGE%20%7C%20Pages%20CleanIP2%20%7C%20VLESS%20%7C%204
+vless://a3f7c91d-4e2b-4a8f-9c3d-1e5b7a9f02d4@savage-vpn.wiripham.workers.dev:443?encryption=none&security=tls&type=ws&host=savage-vpn.wiripham.workers.dev&sni=savage-vpn.wiripham.workers.dev&path=%2F#SAVAGE%20%7C%20Worker%20%7C%20VLESS%20%7C%205
+vless://a3f7c91d-4e2b-4a8f-9c3d-1e5b7a9f02d4@104.21.32.1:443?encryption=none&security=tls&type=ws&host=savage-vpn.wiripham.workers.dev&sni=savage-vpn.wiripham.workers.dev&path=%2F#SAVAGE%20%7C%20Worker%20CleanIP%20%7C%20VLESS%20%7C%206
