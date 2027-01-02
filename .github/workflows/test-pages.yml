@@ -20,8 +20,10 @@ jobs:
           ./sing-box run -c config.json > sb.log 2>&1 &
           sleep 3
           echo "=== trace via proxy ==="
-          curl -s --max-time 20 -x socks5h://127.0.0.1:18099 https://www.cloudflare.com/cdn-cgi/trace | grep -E '^(ip|loc|colo)=' || echo TRACE_FAILED
+          curl -s --max-time 20 -x socks5h://127.0.0.1:18099 -o /dev/null -w 'example_code=%{http_code} time=%{time_total}\n' https://example.com/ || echo EXAMPLE_FAILED
+          curl -s --max-time 20 -x socks5h://127.0.0.1:18099 https://api.ipify.org || echo IP_FAILED
+          echo
           echo "=== 1MB download via proxy ==="
-          curl -s --max-time 40 -x socks5h://127.0.0.1:18099 -o /dev/null -w 'code=%{http_code} bytes=%{size_download} speed_Bps=%{speed_download} time=%{time_total}\n' 'https://speed.cloudflare.com/__down?bytes=1000000' || echo DOWNLOAD_FAILED
+          curl -s --max-time 40 -x socks5h://127.0.0.1:18099 -o /dev/null -w 'code=%{http_code} bytes=%{size_download} speed_Bps=%{speed_download} time=%{time_total}\n' 'https://proof.ovh.net/files/1Mb.dat' || echo DOWNLOAD_FAILED
           echo "=== sing-box log ==="
           cat sb.log
