@@ -1,10 +1,6 @@
 name: SAVAGE VPN update
 
 on:
-  schedule:
-    # every 3 hours (UTC). Real proxy testing takes minutes; hourly would
-    # mostly re-test the same pool and spam commits.
-    - cron: "*/15 * * * *"
   workflow_dispatch:
     inputs:
       test_limit:
